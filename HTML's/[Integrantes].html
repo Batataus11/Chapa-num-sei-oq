@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+  <html lang="pt-BR">
+
+    <head>
+      <meta charset="UTF-8">
+      <title>Chapa 1 | IFTM</title>
+
+      <meta name="description" content="Chapa 1 do IFTM - Integrantes">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="icon" href="../Figuras & Vídeos/Logo_Chapa.ico">
+      <link rel="stylesheet" href="../CSS/[Informações] CSS.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    </head>
+
+<body>
+
+  <header id="header">
+    <div class="container-header">
+        <div class="menu">
+          <input type="checkbox" id="menu-toggle">
+
+          <label for="menu-toggle" class="menu-icon" aria-label="Abrir ou fechar menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <label for="menu-toggle" class="overlay"></label>
+
+        <nav class="menu-lateral">
+          <h1><strong>- Menu Lateral -</strong></h1>
+
+          <a href="../[Abertura].html">
+            <span><strong>• Abertura</strong></span>
+          </a>
+
+          <a href="[Conceito].html">
+            <span><strong>• Conceito</strong></span>
+          </a>
+
+          <a href="[Importancia].html">
+            <span><strong>• Importância</strong></span>
+          </a>
+
+          <a href="[Integrantes].html">
+            <span><strong>• Integrantes</strong></span>
+          </a>
+
+          <a href="[Propostas].html">
+            <span><strong>• Propostas</strong></span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+<div class="banner-if">
+
+<div class="container-header">
+
+<div class="logo-busca-area">
+
+<div class="identidade-visual">
+
+  <div class="logo-area">
+    <img src="../Figuras & Vídeos/Logo_IFTM.png" alt="Logo do IFTM" class="logo-if">
+    
+    <div class="texto-logo">
+      <p class="instituicao-nome">INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO TRIÂNGULO MINEIRO</p>
+
+      <h1 class="logo-texto">IFTM - CAMPUS UBERABA PARQUE TECNOLÓGICO</h1>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="busca-redes">
+
+  <form class="campo-busca" id="busca" onsubmit="buscar(event)">
+
+    <label for="busca-input" class="sr-only"></label>
+
+    <input 
+      type="search"
+      id="busca-input"
+      name="q"
+      placeholder="Buscar no portal..."
+      autocomplete="off"
+    >
+
+    <button type="submit" aria-label="Buscar">
+      <i class="material-icons">search</i>
+    </button>
+  </form>
+
+</div>
+</div>
+</div>
+</div>
+
+<main id="conteudo">
+
+  <div id="resultados-busca"></div>
+
+  <section class="gremio">
+
+    <h1>Integrantes da Nossa Chapa</h1>
+
+  <div class="integrantes-area">
+    <img src="../Figuras & Vídeos/Integrantes da Chapa 1.png" 
+      alt="Integrantes da Chapa 1" 
+      class="integrantes" 
+      width="500">
+  </div>
+
+<table class="lista">
+
+  <thead>
+    <tr>
+      <th>Cargo</th>
+      <th>Nome</th>
+      <th>Curso Técnico / Série</th>
+      <th>Perfil</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+  <tr>
+    <td>Presidente</td>
+    <td>Ricardo José Ferreira da Silva</td>
+    <td>2° Ano - Computação Gráfica (TCG)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Ricardo José Ferreira da Silva',
+        '<strong>Presidente da Chapa 1.</strong> Responsável por coordenar as atividades da Chapa 1, representar os estudantes perante a instituição e conduzir reuniões e decisões da diretoria. Atua na organização das ações da gestão e no fortalecimento da participação estudantil.',
+        '../Figuras & Vídeos/Integrantes/Ricardo José Ferreira da Silva.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Vice-presidente</td>
+    <td>Otávio Henrique Araújo Jorge</td>
+    <td>2° Ano - Computação Gráfica (TCG)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Otávio Henrique Araújo Jorge',
+        '<strong>Vice-presidente da Chapa 1.</strong> Responsável por auxiliar o presidente na coordenação das atividades do Grêmio e na organização das ações da diretoria. Assume as responsabilidades da presidência quando necessário e contribui para o planejamento e execução dos projetos da gestão.',
+        '../Figuras & Vídeos/Integrantes/Otávio Henrique Araújo Jorge.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Secretário-Geral<br>
+        1° Secretário
+    </td>
+    <td>Carlos Gabriel Targino de Souza Santos<br>
+        Alexandre Nascimento Crosara
+    </td>
+    <td>2° Ano - Computação Gráfica (TCG)<br>
+        3° Ano - Eletrônica (TELE)
+    </td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Carlos Gabriel Targino de Souza Santos<br>Alexandre Nascimento Crosara',
+        '<strong>Secretários da Chapa 1.</strong> Responsáveis pela organização administrativa do Grêmio, auxiliando na comunicação interna da diretoria, na preparação de reuniões e na coordenação das atividades administrativas da entidade.',
+        '../Figuras & Vídeos/Integrantes/Carlos Gabriel Targino de Souza Santos & Alexandre Nascimento Crosara.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Tesoureira-Geral<br>
+        1ª Tesoureira
+    </td>
+    <td>Maria Eduarda Fernandes Prado<br>
+        Ana Clara Gomes da Silva
+    </td>
+    <td>3° Ano - Computação Gráfica (TCG)<br>
+        3° Ano - Computação Gráfica (TCG)
+    </td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Maria Eduarda Fernandes Prado<br>Ana Clara Gomes da Silva',
+        '<strong>Tesoureiras da Chapa 1.</strong> Responsáveis pela administração financeira do Grêmio, organizando recursos, acompanhando receitas e despesas e garantindo o uso responsável dos recursos destinados às atividades da entidade.',
+        '../Figuras & Vídeos/Integrantes/Maria Eduarda Fernandes Prado & Ana Clara Gomes da Silva.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretora de Imprensa e Comunicação</td>
+    <td>Maria Júlia Justino Cintra</td>
+    <td>3° Ano - Eletrônica (TELE)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Maria Júlia Justino Cintra',
+        '<strong>Diretora de Imprensa e Comunicação da Chapa 1.</strong> Responsável pela divulgação das ações do Grêmio, produção de conteúdos informativos e comunicação com a comunidade escolar por meio de redes sociais, cartazes e outros meios de divulgação.',
+        '../Figuras & Vídeos/Integrantes/Maria Júlia Justino Cintra.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretora Social</td>
+    <td>Isabella Gonçalves Junger dos Santos</td>
+    <td>3° Ano - Eletrônica (TELE)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Isabella Gonçalves Junger dos Santos',
+        '<strong>Diretora Social da Chapa 1.</strong> Responsável pela atuação na articulação entre o Grêmio, a direção da escola, professores e demais setores da instituição, promovendo diálogo, cooperação e fortalecimento das relações institucionais.',
+        '../Figuras & Vídeos/Integrantes/Isabella Gonçalves Junger dos Santos.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretora de Cultura e Eventos</td>
+    <td>Sophia Silva dos Santos</td>
+    <td>2° Ano - Desenvolvimento de Sistemas (TDS)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Sophia Silva dos Santos',
+        '<strong>Diretora de Cultura e Eventos da Chapa 1.</strong> Responsável pela organização de eventos culturais, educativos e de integração entre os estudantes, promovendo atividades que incentivem a participação, a criatividade e a convivência no ambiente escolar.',
+        '../Figuras & Vídeos/Integrantes/Sophia Silva dos Santos.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretor de Esportes e Lazer</td>
+    <td>Thales Henrique Silva Veronese</td>
+    <td>3° Ano - Desenvolvimento de Sistemas (TDS)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Thales Henrique Silva Veronese',
+        '<strong>Diretor de Esportes e Lazer da Chapa 1.</strong> Responsável por coordenar ações e atividades esportivas promovidas pelo Grêmio, incentivando a prática de esportes, a integração entre os estudantes e a promoção de hábitos saudáveis.',
+        '../Figuras & Vídeos/Integrantes/Thales Henrique Silva Veronese.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretor de Políticas Educacionais</td>
+    <td>Mikael Costa Amaral</td>
+    <td>1° Ano - Desenvolvimento de Sistemas (TDS)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Mikael Costa Amaral',
+        '<strong>Diretor de Políticas Educacionais da Chapa 1.</strong> Responsável por atuar na discussão e acompanhamento de temas relacionados à educação, propondo iniciativas que contribuam para a melhoria do ensino, da aprendizagem e das condições acadêmicas dos estudantes.',
+        '../Figuras & Vídeos/Integrantes/Mikael Costa Amaral.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretora de Saúde e Meio Ambiente</td>
+    <td>Érica Cerqueira dos Santos</td>
+    <td>3° Ano - Computação Gráfica (TCG)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Érica Cerqueira dos Santos',
+        '<strong>Diretora de Saúde e Meio Ambiente da Chapa 1.</strong> Responsável por coordenar ações e projetos voltados à conscientização ambiental, incentivando práticas sustentáveis, preservação do meio ambiente e iniciativas ecológicas dentro da comunidade escolar.',
+        '../Figuras & Vídeos/Integrantes/Érica Cerqueira dos Santos.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Diretor de Tecnologia e Inovação</td>
+    <td>Samuel Henrique Galdino Borges</td>
+    <td>2° Ano - Computação Gráfica (TCG)</td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'Samuel Henrique Galdino Borges',
+        '<strong>Diretor de Tecnologia e Inovação da Chapa 1.</strong> Responsável por apoiar o uso de tecnologias nas ações da Chapa 1, colaborando na organização de ferramentas digitais, divulgação online e iniciativas relacionadas à inovação no ambiente escolar.',
+        '../Figuras & Vídeos/Integrantes/Samuel Henrique Galdino Borges.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Conselheiros Suplentes</td>
+    <td>José Roberto Serafim Pereira Filho<br>
+        Rita de Cássia Pita dos Santos<br>
+        João Marcelo Oliveira de Paula
+    </td>
+    <td>1° Ano - Desenvolvimento de Sistemas (TDS)<br>
+        2° Ano - Eletrônica (TELE)<br>
+        1° Ano - Eletrônica (TELE)
+    </td>
+    <td>
+      <button class="botao-integrante"
+        onclick="abrirPopup(
+        'José Roberto Serafim Pereira Filho<br>Rita de Cássia Pita dos Santos<br>João Marcelo Oliveira de Paula',
+        '<strong>Conselheiros Suplentes da Chapa 1.</strong> Responsável por atuar como substituto de algum cargo do Grêmio quando necessário em alguma reunião, garantindo a continuidade das atividades e contribuindo para o bom funcionamento do setor.',
+        '../Figuras & Vídeos/Integrantes/José Roberto Serafim Pereira Filho.png',
+        '../Figuras & Vídeos/Integrantes/Rita de Cássia Pita dos Santos.png',
+        '../Figuras & Vídeos/Integrantes/João Marcelo Oliveira de Paula.png'
+      )">
+      Ver perfil
+      </button>
+    </td>
+  </tr>
+
+  </tbody>
+
+</table>
+
+</section>
+
+</main>
+
+<div id="popup" class="popup">
+  <div class="popup-conteudo">
+    
+    <span class="fechar" onclick="fecharPopup()">✕</span>
+    
+      <div class="popup-header">
+        <div id="popup-imagens" class="popup-imagens"></div>
+        <h2 id="popup-nome"></h2>
+      </div>
+
+    <p id="popup-descricao" class="descricao"></p>
+
+  </div>
+</div>
+
+<button class="botao-topo" id="btnTopo" onclick="voltarTopo()">
+   Voltar ao Topo ↑
+</button>
+
+<footer class="footer">
+  <div class="footer-container">
+
+  <div class="footer-bottom">
+    <p>© Desenvolvido pelo Diretor de Tecnologia e Inovação (Samuel Henrique Galdino Borges)</p>
+  </div>
+</div>
+</footer>
+
+<script>
+
+  function abrirPopup(nome, descricao, ...imagens){
+
+  document.getElementById("popup").style.display = "flex";
+
+  document.getElementById("popup-nome").innerHTML = nome;
+
+  document.getElementById("popup-descricao").innerHTML = descricao;
+
+  const areaImagens = document.getElementById("popup-imagens");
+
+  areaImagens.innerHTML = "";
+
+  imagens.forEach(img => {
+
+    const imagemElemento = document.createElement("img");
+
+    imagemElemento.src = img;
+
+    areaImagens.appendChild(imagemElemento);
+
+  });
+
+}
+
+  function fecharPopup(){
+
+    document.getElementById("popup").style.display = "none";
+  }
+
+  const botao = document.getElementById("btnTopo");
+
+  window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 0){
+      botao.style.display = "block";
+    }
+
+    else{
+      botao.style.display = "none";
+    }
+  };
+
+  function voltarTopo(){
+
+    document.getElementById("header").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+
+  function buscar(event){
+
+    event.preventDefault();
+
+    const termo = document
+      .getElementById("busca-input")
+      .value
+      .toLowerCase()
+      .trim();
+
+    const conteudo = document.getElementById("conteudo");
+
+    const area = document.getElementById("resultados-busca");
+
+    area.innerHTML = "<h2>Resultados da Busca</h2>";
+
+    if(termo === ""){
+
+      area.innerHTML += `
+        <p>Digite algo para buscar.</p>
+      `;
+
+      return;
+    }
+
+    const elementos = conteudo.querySelectorAll(
+      "h1, h2, h3, p, li, td, th"
+    );
+
+    let encontrados = 0;
+
+    const resultadosJaMostrados = [];
+
+    elementos.forEach(el => {
+
+      const texto = el.innerText
+        .replace(/\s+/g, " ")
+        .trim();
+
+      if(
+        texto.toLowerCase().includes(termo)
+        &&
+        !resultadosJaMostrados.includes(texto)
+      ){
+
+        encontrados++;
+
+        resultadosJaMostrados.push(texto);
+
+        area.innerHTML += `
+          <div class="resultado-item">
+            ${texto}
+          </div>
+        `;
+      }
+
+    });
+
+    if(encontrados === 0){
+
+      area.innerHTML += `
+        <p>Nenhum resultado encontrado.</p>
+      `;
+    }
+
+    area.scrollIntoView({
+      behavior: "smooth"
+    });
+
+  }
+
+  const links = document.querySelectorAll(".menu-lateral a");
+
+  const paginaAtual = window.location.pathname
+    .split("/")
+    .pop();
+
+  links.forEach(link => {
+
+    const href = link.getAttribute("href");
+
+    if(href === paginaAtual){
+
+      link.classList.add("ativo");
+    }
+
+  });
+
+</script>
+
+</body>
+
+</html>

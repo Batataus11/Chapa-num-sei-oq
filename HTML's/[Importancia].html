@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+  <html lang="pt-BR">
+
+    <head>
+      <meta charset="UTF-8">
+      <title>Chapa 1 | IFTM</title>
+
+      <meta name="description" content="Chapa n° 1 do IFTM - Importância">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="icon" href="../Figuras & Vídeos/Logo_Chapa.ico">
+      <link rel="stylesheet" href="../CSS/[Informações] CSS.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    </head>
+
+<body>
+
+  <header id="header">
+    <div class="container-header">
+        <div class="menu">
+          <input type="checkbox" id="menu-toggle">
+
+          <label for="menu-toggle" class="menu-icon" aria-label="Abrir ou fechar menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <label for="menu-toggle" class="overlay"></label>
+
+        <nav class="menu-lateral">
+          <h1><strong>- Menu Lateral -</strong></h1>
+
+          <a href="../[Abertura].html">
+            <span><strong>• Abertura</strong></span>
+          </a>
+
+          <a href="[Conceito].html">
+            <span><strong>• Conceito</strong></span>
+          </a>
+
+          <a href="[Importancia].html">
+            <span><strong>• Importância</strong></span>
+          </a>
+
+          <a href="[Integrantes].html">
+            <span><strong>• Integrantes</strong></span>
+          </a>
+
+          <a href="[Propostas].html">
+            <span><strong>• Propostas</strong></span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+<div class="banner-if">
+
+<div class="container-header">
+
+<div class="logo-busca-area">
+
+<div class="identidade-visual">
+
+  <div class="logo-area">
+    <img src="../Figuras & Vídeos/Logo_IFTM.png" alt="Logo do IFTM" class="logo-if">
+    
+    <div class="texto-logo">
+      <p class="instituicao-nome">INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO TRIÂNGULO MINEIRO</p>
+
+      <h1 class="logo-texto">IFTM - CAMPUS UBERABA PARQUE TECNOLÓGICO</h1>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="busca-redes">
+
+  <form class="campo-busca" id="busca" onsubmit="buscar(event)">
+
+    <label for="busca-input" class="sr-only"></label>
+
+    <input 
+      type="search"
+      id="busca-input"
+      name="q"
+      placeholder="Buscar no portal..."
+      autocomplete="off"
+    >
+
+    <button type="submit" aria-label="Buscar">
+      <i class="material-icons">search</i>
+    </button>
+  </form>
+
+</div>
+</div>
+</div>
+</div>
+
+<main id="conteudo">
+
+  <div id="resultados-busca"></div>
+
+  <section class="propostas">
+
+  <div class="logo-propostas">
+
+    <div class="titulo-propostas">
+      <img src="../Figuras & Vídeos/Logotipo da Chapa n° 1.png" alt="Logotipo da Chapa n° 1" class="icone-titulo">
+
+      <h1>Importância do Grêmio Estudantil</h1>
+
+    </div>
+  </div>
+
+    <div class="caixa-texto">
+
+    <p>O Grêmio Estudantil possui um papel fundamental na construção de uma escola mais democrática, participativa e acolhedora. Por meio dele, os(as) estudantes têm a oportunidade de expressar suas opiniões, apresentar sugestões e participar ativamente das decisões e melhorias relacionadas ao ambiente escolar.</p>
+    <p>A importância do Grêmio vai além da representação estudantil. Ele funciona como uma ponte entre os alunos e a gestão da instituição, fortalecendo o diálogo, a comunicação e a cooperação entre estudantes, professores, coordenação e direção. Essa interação contribui para a criação de um ambiente mais harmonioso, respeitoso e colaborativo.</p>
+    <p>Outro aspecto importante é o incentivo ao protagonismo juvenil. Ao participar das atividades gremistas, os estudantes desenvolvem habilidades essenciais para a vida pessoal, acadêmica e profissional, como liderança, responsabilidade, organização, empatia, trabalho em equipe e capacidade de tomar decisões coletivas.</p>
+    <p>O Grêmio também contribui para a promoção de ações culturais, esportivas, sociais e educacionais dentro da escola. Eventos, campanhas solidárias, palestras, oficinas, gincanas e projetos de integração ajudam a fortalecer os vínculos entre os estudantes e tornam o ambiente escolar mais dinâmico, inclusivo e participativo.</p>
+    <p>Além disso, o Grêmio Estudantil auxilia na formação cidadã dos jovens, estimulando valores como respeito, ética, solidariedade, participação social e consciência coletiva. A convivência e o envolvimento em projetos colaborativos fazem com que os estudantes compreendam melhor a importância do diálogo, da democracia e da responsabilidade social.</p>
+    <p>Participar do Grêmio Estudantil significa fazer parte das mudanças positivas da escola, contribuindo para melhorias que beneficiam toda a comunidade acadêmica. Dessa forma, o Grêmio se torna um importante instrumento de transformação social, fortalecendo a voz estudantil e incentivando os jovens a serem protagonistas do presente e do futuro.</p>
+
+    </div>
+
+    <h2>JUNTOS, OS ESTUDANTES PODEM CONSTRUIR UMA ESCOLA MAIS PARTICIPATIVA, DEMOCRÁTICA E ACOLHEDORA PARA TODOS.</h2><br>
+    <h2>PARTICIPE PARA FORTALECER E AJUDAR NESSA LUTA!</h2>
+
+</section>
+
+  <footer class="footer">
+  <div class="footer-container">
+
+  <div class="footer-bottom">
+    <p>© Desenvolvido pelo Diretor de Tecnologia e Inovação (Samuel Henrique Galdino Borges)</p>
+  </div>
+</div>
+</footer>
+
+<script>
+
+  function voltarTopo(){
+
+    document.getElementById("header").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+
+  function buscar(event){
+
+    event.preventDefault();
+
+    const termo = document
+      .getElementById("busca-input")
+      .value
+      .toLowerCase()
+      .trim();
+
+    const conteudo = document.getElementById("conteudo");
+
+    const area = document.getElementById("resultados-busca");
+
+    area.innerHTML = "<h2>Resultados da Busca</h2>";
+
+    if(termo === ""){
+
+      area.innerHTML += `
+        <p>Digite algo para buscar.</p>
+      `;
+
+      return;
+    }
+
+    const elementos = conteudo.querySelectorAll(
+      "h1, h2, h3, p, li, td, th"
+    );
+
+    let encontrados = 0;
+
+    const resultadosJaMostrados = [];
+
+    elementos.forEach(el => {
+
+      const texto = el.innerText
+        .replace(/\s+/g, " ")
+        .trim();
+
+      if(
+        texto.toLowerCase().includes(termo)
+        &&
+        !resultadosJaMostrados.includes(texto)
+      ){
+
+        encontrados++;
+
+        resultadosJaMostrados.push(texto);
+
+        area.innerHTML += `
+          <div class="resultado-item">
+            ${texto}
+          </div>
+        `;
+      }
+
+    });
+
+    if(encontrados === 0){
+
+      area.innerHTML += `
+        <p>Nenhum resultado encontrado.</p>
+      `;
+    }
+
+    area.scrollIntoView({
+      behavior: "smooth"
+    });
+
+  }
+
+  const links = document.querySelectorAll(".menu-lateral a");
+
+  const paginaAtual = window.location.pathname
+    .split("/")
+    .pop();
+
+  links.forEach(link => {
+
+    const href = link.getAttribute("href");
+
+    if(href === paginaAtual){
+
+      link.classList.add("ativo");
+    }
+
+  });
+
+</script>
+
+</body>
+
+</html>

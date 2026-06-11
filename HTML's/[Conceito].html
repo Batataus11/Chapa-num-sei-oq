@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+  <html lang="pt-BR">
+
+    <head>
+      <meta charset="UTF-8">
+      <title>Grêmio Estudantil | IFTM</title>
+
+      <meta name="description" content="Chapa n° 1 do IFTM - Conceito">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="icon" href="../Figuras & Vídeos/Logo_Chapa.ico">
+      <link rel="stylesheet" href="../CSS/[Informações] CSS.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    </head>
+
+<body>
+
+  <header id="header">
+    <div class="container-header">
+        <div class="menu">
+          <input type="checkbox" id="menu-toggle">
+
+          <label for="menu-toggle" class="menu-icon" aria-label="Abrir ou fechar menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <label for="menu-toggle" class="overlay"></label>
+
+        <nav class="menu-lateral">
+          <h1><strong>- Menu Lateral -</strong></h1>
+
+          <a href="../[Abertura].html">
+            <span><strong>• Abertura</strong></span>
+          </a>
+
+          <a href="[Conceito].html">
+            <span><strong>• Conceito</strong></span>
+          </a>
+
+          <a href="[Importancia].html">
+            <span><strong>• Importância</strong></span>
+          </a>
+
+          <a href="[Integrantes].html">
+            <span><strong>• Integrantes</strong></span>
+          </a>
+
+          <a href="[Propostas].html">
+            <span><strong>• Propostas</strong></span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+<div class="banner-if">
+
+<div class="container-header">
+
+<div class="logo-busca-area">
+
+<div class="identidade-visual">
+
+  <div class="logo-area">
+    <img src="../Figuras & Vídeos/Logo_IFTM.png" alt="Logo do IFTM" class="logo-if">
+    
+    <div class="texto-logo">
+      <p class="instituicao-nome">INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO TRIÂNGULO MINEIRO</p>
+
+      <h1 class="logo-texto">IFTM - CAMPUS UBERABA PARQUE TECNOLÓGICO</h1>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="busca-redes">
+
+  <form class="campo-busca" id="busca" onsubmit="buscar(event)">
+
+    <label for="busca-input" class="sr-only"></label>
+
+    <input 
+      type="search"
+      id="busca-input"
+      name="q"
+      placeholder="Buscar no portal..."
+      autocomplete="off"
+    >
+
+    <button type="submit" aria-label="Buscar">
+      <i class="material-icons">search</i>
+    </button>
+  </form>
+
+</div>
+</div>
+</div>
+</div>
+
+<main id="conteudo">
+
+  <div id="resultados-busca"></div>
+
+  <section class="propostas">
+
+  <div class="logo-propostas">
+
+    <div class="titulo-propostas">
+      <img src="../Figuras & Vídeos/Logotipo da Chapa n° 1.png" alt="Logotipo da Chapa n° 1" class="icone-titulo">
+
+      <h1>O Que é o Grêmio Estudantil?</h1>
+
+    </div>
+  </div>
+
+    <div class="caixa-texto">
+
+    <p>O Grêmio Estudantil é a entidade responsável por representar os(as) estudantes dentro da instituição de ensino, atuando como um espaço democrático de participação, diálogo e organização estudantil. Seu principal objetivo é garantir que os alunos tenham voz ativa na escola, podendo apresentar ideias, sugestões, necessidades e propostas que contribuam para a melhoria do ambiente escolar.</p>
+    <p>Formado e administrado pelos próprios estudantes, o Grêmio Estudantil promove a integração entre os alunos e fortalece a comunicação com professores, coordenação e direção. Através dessa representação, os estudantes podem participar mais diretamente das decisões e discussões relacionadas à vida acadêmica e à convivência escolar.</p>
+    <p>Além da função representativa, o Grêmio também organiza atividades culturais, esportivas, sociais, educacionais e recreativas. Entre as ações desenvolvidas podem estar palestras, campeonatos, campanhas solidárias, gincanas, eventos comemorativos, oficinas e projetos voltados ao bem-estar estudantil e à valorização da comunidade escolar.</p>
+    <p>O Grêmio Estudantil também incentiva o protagonismo juvenil, estimulando os(as) estudantes a desenvolver habilidades como liderança, responsabilidade, trabalho em equipe, comunicação, criatividade e senso crítico. Participar do Grêmio é uma oportunidade de crescimento pessoal, social e acadêmico, permitindo que os jovens aprendam a atuar de forma participativa e colaborativa.</p>
+    <p>Seu funcionamento é garantido pela Lei Federal nº 7.398/1985, conhecida como Lei do Grêmio Livre, que assegura aos estudantes o direito de organização em entidades representativas dentro das escolas. Dessa forma, o Grêmio possui autonomia para atuar em defesa dos interesses estudantis, sempre respeitando seu estatuto e os princípios democráticos.</p>
+    <p>Mais do que uma organização estudantil, o Grêmio representa a união dos estudantes e o fortalecimento da participação jovem dentro da escola, contribuindo para a construção de um ambiente mais acolhedor, democrático, participativo e inclusivo.</p>
+
+    </div>
+
+    <h2>FAÇA PARTE DA MUDANÇA QUE VOCÊ QUER VER NA NOSSA ESCOLA. PARTICIPE, COLABORE E ENGAJE-SE!</h2><br>
+    <h2>VOTE EM NOSSA CHAPA!</h2>
+
+</section>
+
+  <footer class="footer">
+  <div class="footer-container">
+
+  <div class="footer-bottom">
+    <p>© Desenvolvido pelo Diretor de Tecnologia e Inovação (Samuel Henrique Galdino Borges)</p>
+  </div>
+</div>
+</footer>
+
+<script>
+
+  function voltarTopo(){
+
+    document.getElementById("header").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+
+  function buscar(event){
+
+    event.preventDefault();
+
+    const termo = document
+      .getElementById("busca-input")
+      .value
+      .toLowerCase()
+      .trim();
+
+    const conteudo = document.getElementById("conteudo");
+
+    const area = document.getElementById("resultados-busca");
+
+    area.innerHTML = "<h2>Resultados da Busca</h2>";
+
+    if(termo === ""){
+
+      area.innerHTML += `
+        <p>Digite algo para buscar.</p>
+      `;
+
+      return;
+    }
+
+    const elementos = conteudo.querySelectorAll(
+      "h1, h2, h3, p, li, td, th"
+    );
+
+    let encontrados = 0;
+
+    const resultadosJaMostrados = [];
+
+    elementos.forEach(el => {
+
+      const texto = el.innerText
+        .replace(/\s+/g, " ")
+        .trim();
+
+      if(
+        texto.toLowerCase().includes(termo)
+        &&
+        !resultadosJaMostrados.includes(texto)
+      ){
+
+        encontrados++;
+
+        resultadosJaMostrados.push(texto);
+
+        area.innerHTML += `
+          <div class="resultado-item">
+            ${texto}
+          </div>
+        `;
+      }
+
+    });
+
+    if(encontrados === 0){
+
+      area.innerHTML += `
+        <p>Nenhum resultado encontrado.</p>
+      `;
+    }
+
+    area.scrollIntoView({
+      behavior: "smooth"
+    });
+
+  }
+
+  const links = document.querySelectorAll(".menu-lateral a");
+
+  const paginaAtual = window.location.pathname
+    .split("/")
+    .pop();
+
+  links.forEach(link => {
+
+    const href = link.getAttribute("href");
+
+    if(href === paginaAtual){
+
+      link.classList.add("ativo");
+    }
+
+  });
+
+</script>
+
+</body>
+
+</html>

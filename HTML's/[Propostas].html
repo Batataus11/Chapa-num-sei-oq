@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+  <html lang="pt-BR">
+
+    <head>
+      <meta charset="UTF-8">
+      <title>Chapa 1 | IFTM</title>
+
+      <meta name="description" content="Chapa n° 1 do IFTM - Propostas">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="icon" href="../Figuras & Vídeos/Logo_Chapa.ico">
+      <link rel="stylesheet" href="../CSS/[Informações] CSS.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    </head>
+
+<body>
+
+  <header id="header">
+    <div class="container-header">
+        <div class="menu">
+          <input type="checkbox" id="menu-toggle">
+
+          <label for="menu-toggle" class="menu-icon" aria-label="Abrir ou fechar menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <label for="menu-toggle" class="overlay"></label>
+
+        <nav class="menu-lateral">
+          <h1><strong>- Menu Lateral -</strong></h1>
+
+          <a href="../[Abertura].html">
+            <span><strong>• Abertura</strong></span>
+          </a>
+
+          <a href="[Conceito].html">
+            <span><strong>• Conceito</strong></span>
+          </a>
+
+          <a href="[Importancia].html">
+            <span><strong>• Importância</strong></span>
+          </a>
+
+          <a href="[Integrantes].html">
+            <span><strong>• Integrantes</strong></span>
+          </a>
+
+          <a href="[Propostas].html">
+            <span><strong>• Propostas</strong></span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+<div class="banner-if">
+
+<div class="container-header">
+
+<div class="logo-busca-area">
+
+<div class="identidade-visual">
+
+  <div class="logo-area">
+    <img src="../Figuras & Vídeos/Logo_IFTM.png" alt="Logo do IFTM" class="logo-if">
+    
+    <div class="texto-logo">
+      <p class="instituicao-nome">INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO TRIÂNGULO MINEIRO</p>
+
+      <h1 class="logo-texto">IFTM - CAMPUS UBERABA PARQUE TECNOLÓGICO</h1>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="busca-redes">
+
+  <form class="campo-busca" id="busca" onsubmit="buscar(event)">
+
+    <label for="busca-input" class="sr-only"></label>
+
+    <input 
+      type="search"
+      id="busca-input"
+      name="q"
+      placeholder="Buscar no portal..."
+      autocomplete="off"
+    >
+
+    <button type="submit" aria-label="Buscar">
+      <i class="material-icons">search</i>
+    </button>
+  </form>
+
+</div>
+</div>
+</div>
+</div>
+
+<main id="conteudo">
+
+  <div id="resultados-busca"></div>
+
+  <section class="propostas">
+
+  <div class="logo-propostas">
+
+    <div class="titulo-propostas">
+      <img src="../Figuras & Vídeos/Logotipo da Chapa n° 1.png" alt="Logotipo da Chapa n° 1" class="icone-titulo">
+
+      <h1>Propostas da Chapa 1</h1>
+
+    </div>
+  </div>
+
+    <div class="caixa-texto">
+
+    <p>As propostas da Chapa 1 têm como objetivo fortalecer a participação dos(as) estudantes na vida escolar, promovendo iniciativas que contribuam para um ambiente mais democrático, inclusivo e dinâmico dentro do IFTM. A atuação do Grêmio busca representar as demandas dos alunos e transformar sugestões da comunidade estudantil em ações concretas.</p> 
+    <p>Entre as principais propostas está o incentivo à realização de eventos culturais, esportivos e educacionais ao longo do ano letivo, criando espaços de integração entre os estudantes e valorizando diferentes talentos e interesses presentes na comunidade escolar. Essas atividades visam tornar o ambiente escolar mais participativo e estimular o envolvimento dos alunos na construção da vida acadêmica.</p> 
+    <p>Outra proposta importante é ampliar os canais de diálogo entre estudantes, professores e gestão da instituição. O Grêmio pretende promover escutas ativas, consultas e espaços de debate para que os(as) alunos(as) possam apresentar suas ideias, sugestões e preocupações, contribuindo para decisões mais representativas dentro da escola.</p> 
+    <p>Também faz parte das propostas incentivar projetos que promovam bem-estar, inclusão e apoio à comunidade estudantil, buscando fortalecer o respeito, a colaboração e o senso de pertencimento entre os alunos. a Chapa 1 se compromete a atuar como ponte entre os estudantes e a instituição, trabalhando para que a escola seja um espaço cada vez mais acolhedor e participativo.</p>
+
+  </div>
+
+  <div class="linha"></div>
+
+  <div class="lista-proposta">
+  <h3>1. Objetivo Geral 
+    <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Objetivo Geral',
+        '<strong>O objetivo geral da gestão da Chapa 1 é fortalecer a representação dos estudantes dentro do campus, ampliando a participação dos alunos nas decisões e atividades que fazem parte da vida escolar.</strong> A proposta busca incentivar o protagonismo estudantil, promover o diálogo entre estudantes e instituição e contribuir para a construção de um ambiente acadêmico mais democrático, participativo e colaborativo.',
+        '../Figuras & Vídeos/Propostas/Objetivo Geral.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+  </h3>
+  <ul>
+    <li>Fortalecer a Chapa 1.</li>
+    <li>Aumentar a visibilidade da entidade dentro do campus.</li>
+    <li>Promover maior integração entre estudantes e comunidade escolar.</li>
+    <li>Incentivar a participação ativa dos alunos na vida do campus.</li>
+  </ul>
+</div>
+
+  <div class="lista-proposta">
+    <h3>2. Criação de Caixa Financeiro
+      <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Criação de Caixa Financeiro',
+        '<strong>A criação de um caixa financeiro para a Chapa 1 tem como finalidade organizar melhor os recursos destinados às atividades e projetos da entidade.</strong> Com um planejamento financeiro estruturado, será possível apoiar eventos culturais, esportivos e educacionais, garantindo maior transparência na gestão dos recursos e permitindo que o grêmio desenvolva iniciativas que beneficiem toda a comunidade estudantil.',
+        '../Figuras & Vídeos/Propostas/Criação de Caixa Financeiro.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+    </h3>
+    <ul>
+      <li>Criação de um caixa financeiro para a Chapa 1.</li>
+      <li>Organização e apoio às atividades e eventos do grêmio.</li>
+    </ul>
+  </div>
+
+  <div class="lista-proposta">
+    <h3>3. Campanhas Educativas e de Conscientização
+      <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Campanhas Educativas e de Conscientização',
+        '<strong>A realização de campanhas educativas e de conscientização será desenvolvida em parceria com núcleos institucionais como NEABI, NEDSEG e NAPNE.</strong> Essas ações têm como objetivo promover a inclusão, o respeito à diversidade e a reflexão sobre temas importantes para a comunidade escolar, fortalecendo valores de convivência, cidadania e responsabilidade social dentro do ambiente acadêmico.',
+        '../Figuras & Vídeos/Propostas/Campanhas Educativas e de Conscientização.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+    </h3>
+    <ul>
+      <li>Parceria com NEABI, NEDSEG e NAPNE.</li>
+      <li>Elaboração de campanhas voltadas à inclusão, reflexão e conscientização.</li>
+    </ul>
+  </div>
+
+  <div class="lista-proposta">
+    <h3>4. Comunicação e Divulgação
+      <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Comunicação e Divulgação',
+        '<strong>Uma comunicação eficiente é fundamental para aproximar a Chapa 1 dos estudantes.</strong> A proposta inclui o uso ativo das redes sociais do grêmio, a produção de conteúdos informativos e a divulgação constante de notícias e oportunidades relacionadas ao campus. Também será realizada a prestação de contas das ações desenvolvidas, garantindo transparência e permitindo que os estudantes acompanhem as iniciativas da gestão.',
+        '../Figuras & Vídeos/Propostas/Comunicação e Divulgação.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+
+    </h3>
+    <ul>
+      <li>Produção de vídeos explicativos sobre a Chapa 1.</li>
+      <li>Prestação de contas sobre as ações realizadas.</li>
+      <li>Uso ativo das redes sociais do grêmio.</li>
+      <li>Divulgação constante de notícias e informações internas do IFTM.</li>
+    </ul>
+  </div>
+
+  <div class="lista-proposta">
+    <h3>5. Atividades Culturais e Educacionais
+      <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Atividades Culturais e Educacionais',
+        '<strong>A organização de atividades culturais e educacionais busca incentivar a criatividade, a expressão artística e a participação dos estudantes em diferentes formas de manifestação cultural.</strong> Eventos, exposições e projetos colaborativos podem contribuir para tornar o ambiente escolar mais dinâmico, valorizando talentos e promovendo momentos de integração entre os alunos.',
+        '../Figuras & Vídeos/Propostas/Atividades Culturais e Educacionais.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+    </h3>
+    <ul>
+      <li>Organização de eventos culturais e expositivos.</li>
+      <li>Valorização da criatividade e participação dos estudantes.</li>
+    </ul>
+  </div>
+
+  <div class="lista-proposta">
+    <h3>6. Integração entre os Estudantes
+      <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Integração entre os Estudantes',
+        '<strong>Promover a integração entre os estudantes é uma das prioridades da proposta.</strong> A ideia é desenvolver projetos e atividades que aproximem alunos de diferentes cursos, turmas e áreas de formação. Essa interação contribui para fortalecer os laços entre os estudantes, ampliar a troca de experiências e construir uma comunidade acadêmica mais unida e colaborativa.',
+        '../Figuras & Vídeos/Propostas/Integração entre os Estudantes.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+    </h3>
+    <ul>
+      <li>Desenvolvimento de projetos que promovam a integração entre os cursos.</li>
+    </ul>
+  </div>
+
+  <div class="lista-proposta">
+    <h3>7. Resultado Esperado
+      <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Resultado Esperado',
+        '<strong>Com a implementação dessas propostas, espera-se fortalecer a atuação da Chapa 1 como representante legítimo dos alunos, aumentando a participação da comunidade estudantil nas atividades do campus.</strong> O resultado esperado é a construção de um ambiente escolar mais participativo, criativo e integrado, no qual os estudantes se sintam representados e motivados a contribuir com o desenvolvimento da instituição.',
+        '../Figuras & Vídeos/Propostas/Resultado Esperado.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+    </h3>
+    <ul>
+      <li>Fortalecimento da representação estudantil.</li>
+      <li>Maior participação dos alunos nas atividades do campus.</li>
+      <li>Construção de um ambiente escolar mais participativo, criativo e integrado à comunidade do IFTM.</li>
+    </ul>
+  </div>
+
+  <div class="lista-proposta">
+  <h3>8. Apoio Acadêmico
+    <td>
+      <button class="botao-proposta"
+        onclick="abrirPopup(
+        'Apoio Acadêmico',
+        '<strong>A proposta de apoio acadêmico busca auxiliar os estudantes que irão participar do ENEM, vestibulares e processos seletivos de instituições de ensino superior.</strong> A iniciativa pretende promover palestras, orientações acadêmicas, rodas de conversa e eventos com a participação de professores, ex-alunos e representantes de universidades, oferecendo informações importantes sobre preparação, oportunidades de ingresso e planejamento para a vida acadêmica.',
+        '../Figuras & Vídeos/Propostas/Apoio Acadêmico.png'
+      )">
+      Saiba mais
+      </button>
+    </td>
+  </h3>
+   <ul>
+    <li>Organização de palestras preparatórias para ENEM e vestibulares.</li>
+    <li>Orientações acadêmicas sobre cursos, universidades e carreiras.</li>
+    <li>Participação de professores e representantes de instituições de ensino superior.</li>
+    <li>Criação de eventos de incentivo à continuidade dos estudos.</li>
+  </ul>
+</div>
+</section>
+
+</main>
+
+<div id="popup" class="popup">
+  <div class="popup-conteudo">
+    
+    <span class="fechar" onclick="fecharPopup()">✕</span>
+    
+      <div class="popup-header-dark">
+        <img id="popup-imagem" src="" alt="Foto da Proposta">
+        <h2 id="popup-nome"></h2>
+      </div>
+
+    <p id="popup-descricao" class="descricao"></p>
+
+  </div>
+</div>
+
+<button class="botao-topo" id="btnTopo" onclick="voltarTopo()">
+   Voltar ao Topo ↑
+</button>
+
+<footer class="footer">
+  <div class="footer-container">
+
+  <div class="footer-bottom">
+    <p>© Desenvolvido pelo Diretor de Tecnologia e Inovação (Samuel Henrique Galdino Borges)</p>
+  </div>
+</div>
+</footer>
+
+<script>
+
+  function abrirPopup(nome, descricao, imagem){
+
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popup-nome").innerHTML = nome;
+    document.getElementById("popup-descricao").innerHTML = descricao;
+    document.getElementById("popup-imagem").src = imagem;
+  }
+
+  function fecharPopup(){
+
+    document.getElementById("popup").style.display = "none";
+  }
+
+  const botao = document.getElementById("btnTopo");
+
+  window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 0){
+      botao.style.display = "block";
+    }
+
+    else{
+      botao.style.display = "none";
+    }
+  };
+
+  function voltarTopo(){
+
+    document.getElementById("header").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+
+  function buscar(event){
+
+    event.preventDefault();
+
+    const termo = document
+      .getElementById("busca-input")
+      .value
+      .toLowerCase()
+      .trim();
+
+    const conteudo = document.getElementById("conteudo");
+
+    const area = document.getElementById("resultados-busca");
+
+    area.innerHTML = "<h2>Resultados da Busca</h2>";
+
+    if(termo === ""){
+
+      area.innerHTML += `
+        <p>Digite algo para buscar.</p>
+      `;
+
+      return;
+    }
+
+    const elementos = conteudo.querySelectorAll(
+      "h1, h2, h3, p, li, td, th"
+    );
+
+    let encontrados = 0;
+
+    const resultadosJaMostrados = [];
+
+    elementos.forEach(el => {
+
+      const texto = el.innerText
+        .replace(/\s+/g, " ")
+        .trim();
+
+      if(
+        texto.toLowerCase().includes(termo)
+        &&
+        !resultadosJaMostrados.includes(texto)
+      ){
+
+        encontrados++;
+
+        resultadosJaMostrados.push(texto);
+
+        area.innerHTML += `
+          <div class="resultado-item">
+            ${texto}
+          </div>
+        `;
+      }
+
+    });
+
+    if(encontrados === 0){
+
+      area.innerHTML += `
+        <p>Nenhum resultado encontrado.</p>
+      `;
+    }
+
+    area.scrollIntoView({
+      behavior: "smooth"
+    });
+
+  }
+
+  const links = document.querySelectorAll(".menu-lateral a");
+
+  const paginaAtual = window.location.pathname
+    .split("/")
+    .pop();
+
+  links.forEach(link => {
+
+    const href = link.getAttribute("href");
+
+    if(href === paginaAtual){
+
+      link.classList.add("ativo");
+    }
+
+  });
+
+</script>
+
+</body>
+
+</html>
